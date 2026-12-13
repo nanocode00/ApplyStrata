@@ -1,0 +1,18 @@
+# Local credentials and private applicant data
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+data/private/
+data/applicants/
+data/applications/
+.local/
+secrets/
+logs/
+
+# Development
+__pycache__/
+.venv/
+node_modules/
+.DS_Store
