@@ -1,8 +1,10 @@
-# CareerOps
+# ApplyStrata
 
 Evidence-driven autonomous job application system.
 
-CareerOps는 지원자의 검증된 정보와 사용자 정책을 바탕으로 채용공고 탐색, 기업 조사, 직무분석, 역량 매칭, 지원서 작성·검증·제출 및 전형 결과 추적을 수행하는 모듈형 AI 에이전트 시스템을 목표로 한다.
+> ApplyStrata는 기존 CareerOps의 새 프로젝트 명칭 제안이다. GitHub 저장소 URL 변경은 아직 대기 중이다. [명칭 변경 기록](docs/decisions/0001-project-name.md)
+
+ApplyStrata는 지원자의 검증된 정보와 사용자 정책을 바탕으로 채용공고 탐색, 기업 조사, 직무분석, 역량 매칭, 지원서 작성·검증·제출 및 전형 결과 추적을 수행하는 모듈형 AI 에이전트 시스템을 목표로 한다.
 
 > 현재 상태: 초기 기획 단계. 아래 기능은 개발 목표이며 구현 완료를 의미하지 않는다.
 
@@ -26,6 +28,13 @@ CareerOps는 지원자의 검증된 정보와 사용자 정책을 바탕으로 �
 - [아키텍처](docs/architecture.md)
 - [설계 원칙](docs/design-principles.md)
 - [개발 로드맵](docs/roadmap.md)
+
+## 선행 조사 및 차별화
+
+- [유사 프로젝트 조사 (2026-12-14)](docs/research/landscape-2026-12-14.md)
+- [차별화 전략 및 평가 가설](docs/differentiation-strategy.md)
+
+직무분석의 깊이, 주장 단위 근거 추적, 시스템 수준 정책 강제, 재현 가능한 평가를 중심으로 기존 프로젝트와 비교한다. 차별화는 아직 검증할 가설이며 구현 성과가 아니다.
 
 ## 범위 및 제한
 
