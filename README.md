@@ -2,8 +2,6 @@
 
 Evidence-driven autonomous job application system.
 
-> ApplyStrata는 기존 CareerOps의 새 프로젝트 명칭 제안이다. GitHub 저장소 URL 변경은 아직 대기 중이다. [명칭 변경 기록](docs/decisions/0001-project-name.md)
-
 ApplyStrata는 지원자의 검증된 정보와 사용자 정책을 바탕으로 채용공고 탐색, 기업 조사, 직무분석, 역량 매칭, 지원서 작성·검증·제출 및 전형 결과 추적을 수행하는 모듈형 AI 에이전트 시스템을 목표로 한다.
 
 > 현재 상태: 초기 기획 단계. 아래 기능은 개발 목표이며 구현 완료를 의미하지 않는다.
