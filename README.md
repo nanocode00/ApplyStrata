@@ -33,6 +33,7 @@ ApplyStrata는 지원자의 검증된 정보와 사용자 정책을 바탕으로
 - [차별화 전략 및 평가 가설](docs/differentiation-strategy.md)
 - [직무분석 구현 심층 조사](docs/research/job-analysis-implementation-2026-12-14.md)
 - [직무분석 방법론 초안](docs/design/job-analysis-methodology.md)
+- [전문가 기준 사례 검토 및 설계 결정 후보](docs/research/expert-reference-review.md)
 
 직무분석의 깊이, 주장 단위 근거 추적, 시스템 수준 정책 강제, 재현 가능한 평가를 중심으로 기존 프로젝트와 비교한다. 차별화는 아직 검증할 가설이며 구현 성과가 아니다.
 
