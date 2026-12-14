@@ -22,13 +22,14 @@ Phase 0–1에서 [유사 프로젝트 조사](research/landscape-2026-12-14.md)
 ## Phase 0 진행 기록 (2026-12-14)
 
 - 완료: [선행 프로젝트 4종의 프롬프트·코드 수준 정적 조사](research/job-analysis-implementation-2026-12-14.md) 및 개선 가설 도출.
-- 검토 중: [직무분석 방법론 초안](design/job-analysis-methodology.md). 요구사항 및 분석 경계를 확정할 필요가 있다.
+- 완료: [전문가 기준 사례 ER-001/002 구조 비교 및 일반화 규칙 후보 도출](research/expert-reference-review.md). 원공고 및 조사 출처 대조는 미완료.
+- 검토 중: [직무분석 방법론 초안](design/job-analysis-methodology.md) 및 전문가 기준 사례에서 도출한 설계 결정 Q1–Q5. 사용자 검토와 재현 평가 후 확정한다.
 - 예정: 스킬 공통 인터페이스, 근거 모델, 출력 스키마 및 평가 세트 계약 설계. 실제 비교 실행 및 구현은 아직 수행하지 않았다.
 
 ## 첫 구현 대상: job-analysis
 
 - 입력: 기업명, 직무명, 공고 원문 또는 출처, 선택적 기업 자료
-- 출력: Role → Responsibility → Task → Activity → Competency, 출처와 근거 유형 및 미확인 사항
+- 출력: Role → Responsibility → Task → Activity의 업무 관계, 별도로 연결되는 Competency 및 Qualification, 출처와 근거 유형 및 미확인 사항
 - 구현 산출물: 독립적인 SKILL.md, 출력 스키마, 보고서 형식
 - 평가 사례: 여러 산업·직무의 공고와 기업 자료, 검수된 기대 결과 및 부정 사례
 - 평가 항목: 업무 누락, 근거 없는 세부 업무·기술스택, 계층 불일치, 과도한 일반화, 추론 표시 누락 및 반복 실행 결과 편차
